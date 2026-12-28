@@ -1,41 +1,38 @@
-
 ---
-name: Bug Report
-about: Report an issue or unexpected application behaviour
-title: "[BUG] "
-labels: bug
+name: Bug report
+about: Create a report to help us improve
+title: ''
+labels: ''
 assignees: ''
+
 ---
 
-## Bug Description
+**Describe the bug**
+A clear and concise description of what the bug is.
 
-Describe the issue clearly.
+**To Reproduce**
+Steps to reproduce the behavior:
+1. Go to '...'
+2. Click on '....'
+3. Scroll down to '....'
+4. See error
 
-## Steps to Reproduce
+**Expected behavior**
+A clear and concise description of what you expected to happen.
 
-1.
-2.
-3.
+**Screenshots**
+If applicable, add screenshots to help explain your problem.
 
-## Expected Behaviour
+**Desktop (please complete the following information):**
+ - OS: [e.g. iOS]
+ - Browser [e.g. chrome, safari]
+ - Version [e.g. 22]
 
-What did you expect to happen?
+**Smartphone (please complete the following information):**
+ - Device: [e.g. iPhone6]
+ - OS: [e.g. iOS8.1]
+ - Browser [e.g. stock browser, safari]
+ - Version [e.g. 22]
 
-## Actual Behaviour
-
-What happened instead?
-
-## Environment
-
-- Operating System:
-- Python Version:
-- Browser:
-- Application Version or Commit:
-
-## Screenshots or Logs
-
-Add relevant screenshots or error logs.
-
-## Additional Context
-
-Add any other information that may help investigate the issue.
+**Additional context**
+Add any other context about the problem here.
